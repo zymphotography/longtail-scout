@@ -11,7 +11,7 @@
 |---|---|---|
 | Project name | LongTail Scout | ✅ ready |
 | Track | AI agents | ✅ ready |
-| Public GitHub repository | https://github.com/zymphotography/longtail-scout (suggested name) | ⏳ TO DO — repo not created yet; push `~/workspace/long-tail/` to a **public** repo |
+| Public GitHub repository | https://github.com/zymphotography/longtail-scout | ✅ done — created + pushed public 2026-12-06 00:30 CST (branch main) |
 | Demo video (≤ 3 min) | Script ready: `DEMO_SCRIPT.md` (~2:50, screen + voice-over, no face) | ⏳ TO DO — record + upload |
 | Role of the CoinGecko API | "LongTail Scout runs entirely on live CoinGecko API data: `/coins/markets` (Solana-ecosystem, lowest market cap first), `/onchain/networks/solana/new_pools` and `/trending_pools` (newest/hottest Solana DEX pools), and `/search/trending`. Every score, flag and alert is computed from these live responses — no static lists, no mock data. For the top-5 tokens that have a CoinGecko coin id, `/news` and `/insights` (PRO-only) add news/insight context; the report's 'Data sources / evidence' section maps every figure to the exact API request behind it. Data by CoinGecko API." | ✅ ready |
 | How the project uses Solana | "Every candidate is a Solana-ecosystem token: either listed in CoinGecko's solana-ecosystem category or traded in a Solana DEX pool (base token vs SOL/USDC). Pool entries carry Solana pool addresses and link to their live GeckoTerminal Solana pool pages. The long-tail ceiling (max $10M market cap / FDV) keeps the focus on low-cap Solana tokens." | ✅ ready |
