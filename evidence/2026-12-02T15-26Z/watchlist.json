@@ -1,0 +1,793 @@
+{
+  "generated_at_utc": "2026-12-02T15:26:38.545509+00:00",
+  "data_source": "CoinGecko public API (api.coingecko.com), no key required",
+  "network": "solana",
+  "params": {
+    "limit": 20,
+    "min_liquidity_usd": 1000.0,
+    "min_volume_usd": 100.0,
+    "max_market_cap_usd": 10000000.0
+  },
+  "stats": {
+    "raw_candidates": 560,
+    "after_filters": 83,
+    "unique_tokens": 79,
+    "pools_seen": 60,
+    "market_rows": 500,
+    "alerts": 32
+  },
+  "api_calls": [
+    {
+      "endpoint": "/coins/markets {'vs_currency': 'usd', 'category': 'solana-ecosystem', 'order': 'market_cap_asc', 'per_page': 250, 'page': 1, 'price_change_percentage': '24h'}",
+      "status": 200,
+      "seconds": 0.54
+    },
+    {
+      "endpoint": "/coins/markets {'vs_currency': 'usd', 'category': 'solana-ecosystem', 'order': 'market_cap_asc', 'per_page': 250, 'page': 2, 'price_change_percentage': '24h'}",
+      "status": 200,
+      "seconds": 0.16
+    },
+    {
+      "endpoint": "/onchain/networks/solana/new_pools {'page': 1}",
+      "status": 200,
+      "seconds": 0.15
+    },
+    {
+      "endpoint": "/onchain/networks/solana/new_pools {'page': 2}",
+      "status": 200,
+      "seconds": 0.15
+    },
+    {
+      "endpoint": "/onchain/networks/solana/trending_pools {'page': 1}",
+      "status": 200,
+      "seconds": 0.15
+    },
+    {
+      "endpoint": "/search/trending ",
+      "status": 200,
+      "seconds": 0.13
+    }
+  ],
+  "source_warnings": [],
+  "alerts": [
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "mihao",
+      "detail": "24h vol $909,956 is 3.2x liquidity ($288,652)",
+      "score": 81.1
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "Warren",
+      "detail": "pool 16.1h old, liquidity $79,438, 24h vol $7,237,741",
+      "score": 77.8
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "Warren",
+      "detail": "24h vol $7,237,741 is 91.1x liquidity ($79,438)",
+      "score": 77.8
+    },
+    {
+      "type": "SHARP_MOVE",
+      "token": "Warren",
+      "detail": "+1830.9% in 24h at $0.02278238270779194",
+      "score": 77.8
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "Jellykit",
+      "detail": "pool 7.7h old, liquidity $68,853, 24h vol $3,899,193",
+      "score": 76.6
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "Jellykit",
+      "detail": "24h vol $3,899,193 is 56.6x liquidity ($68,853)",
+      "score": 76.6
+    },
+    {
+      "type": "SHARP_MOVE",
+      "token": "Jellykit",
+      "detail": "+2353.5% in 24h at $0.0007330889296463704",
+      "score": 76.6
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "CatBoy",
+      "detail": "pool 15.1h old, liquidity $110,054, 24h vol $1,817,871",
+      "score": 76.2
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "CatBoy",
+      "detail": "24h vol $1,817,871 is 16.5x liquidity ($110,054)",
+      "score": 76.2
+    },
+    {
+      "type": "SHARP_MOVE",
+      "token": "CatBoy",
+      "detail": "+2229.5% in 24h at $0.0022132119433137896",
+      "score": 76.2
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "JOB",
+      "detail": "24h vol $2,069,863 is 9.1x liquidity ($226,285)",
+      "score": 73.3
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "DELIA",
+      "detail": "24h vol $624,587 is 21.9x liquidity ($28,515)",
+      "score": 71.7
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "INFINITE",
+      "detail": "24h vol $1,202,572 is 38.9x liquidity ($30,892)",
+      "score": 70.2
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "BUFFETT",
+      "detail": "pool 16.3h old, liquidity $19,842, 24h vol $5,924,593",
+      "score": 68.8
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "BUFFETT",
+      "detail": "24h vol $5,924,593 is 298.6x liquidity ($19,842)",
+      "score": 68.8
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "BUFFETTCOIN",
+      "detail": "pool 16.4h old, liquidity $9,691, 24h vol $4,575,258",
+      "score": 68.6
+    },
+    {
+      "type": "VOLUME_SPIKE",
+      "token": "BUFFETTCOIN",
+      "detail": "24h vol $4,575,258 is 472.1x liquidity ($9,691)",
+      "score": 68.6
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "PETRYK",
+      "detail": "pool 0.0h old, liquidity $3,541, 24h vol $16,214",
+      "score": 58.1
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "A\\",
+      "detail": "pool 0.0h old, liquidity $3,144, 24h vol $4,186",
+      "score": 50.8
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "JACKET",
+      "detail": "pool 0.0h old, liquidity $2,516, 24h vol $3,902",
+      "score": 49.8
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "uinhim",
+      "detail": "pool 0.0h old, liquidity $3,594, 24h vol $401",
+      "score": 49.2
+    },
+    {
+      "type": "SHARP_MOVE",
+      "token": "uinhim",
+      "detail": "+132.5% in 24h at $4.8388387665686195e-06",
+      "score": 49.2
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "Hump",
+      "detail": "pool 0.0h old, liquidity $1,802, 24h vol $2,351",
+      "score": 49.0
+    },
+    {
+      "type": "TRENDING",
+      "token": "Stupid Inu",
+      "detail": "in CoinGecko trending top 15 right now",
+      "score": 48.6
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "Giver",
+      "detail": "pool 0.0h old, liquidity $3,420, 24h vol $2,074",
+      "score": 48.6
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "ANT",
+      "detail": "pool 0.0h old, liquidity $3,264, 24h vol $2,628",
+      "score": 46.6
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "67LON",
+      "detail": "pool 0.0h old, liquidity $2,756, 24h vol $979",
+      "score": 41.0
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "MWGA",
+      "detail": "pool 0.0h old, liquidity $1,956, 24h vol $135",
+      "score": 34.8
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "DDI",
+      "detail": "pool 0.0h old, liquidity $2,594, 24h vol $518",
+      "score": 34.5
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "CHARITY",
+      "detail": "pool 0.0h old, liquidity $1,512, 24h vol $103",
+      "score": 31.2
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": ".com",
+      "detail": "pool 0.0h old, liquidity $1,666, 24h vol $164",
+      "score": 29.0
+    },
+    {
+      "type": "NEW_POOL_LIQUID",
+      "token": "pingsywing",
+      "detail": "pool 0.0h old, liquidity $1,761, 24h vol $117",
+      "score": 28.6
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "mihao",
+      "pair": "mihao / SOL",
+      "source": "onchain_pool",
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "price_usd": 0.005033652533024876,
+      "liquidity_usd": 288652.1605,
+      "volume_24h_usd": 909956.20399713,
+      "price_change_24h_pct": -5.272,
+      "market_cap_usd": 4733694.60656853,
+      "fdv_usd": 4733694.19342499,
+      "unique_traders_24h": 3023,
+      "txns_24h": 10660,
+      "pool_created_at": "2026-10-25T16:43:15+00:00",
+      "score": 81.1,
+      "breakdown": {
+        "liquidity": 20.4,
+        "volume": 21.3,
+        "momentum": 9.5,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $909,956; deep liquidity $288,652; -5.3% / 24h; pool 37.9d old"
+    },
+    {
+      "name": "Warren",
+      "pair": "Warren / BRK.Bx",
+      "source": "onchain_pool",
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "price_usd": 0.02278238270779194,
+      "liquidity_usd": 79438.4112,
+      "volume_24h_usd": 7237740.74711785,
+      "price_change_24h_pct": 1830.927,
+      "market_cap_usd": null,
+      "fdv_usd": 490529.75307,
+      "unique_traders_24h": 16495,
+      "txns_24h": 102671,
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "score": 77.8,
+      "breakdown": {
+        "liquidity": 18.3,
+        "volume": 24.5,
+        "momentum": 5.0,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "EXTREME_MOVE",
+        "NEW_POOL_24H"
+      ],
+      "reason": "heavy 24h volume $7,237,741; liquidity $79,438; +1830.9% / 24h; pool 16.2h old; risk: EXTREME_MOVE, NEW_POOL_24H"
+    },
+    {
+      "name": "Jellykit",
+      "pair": "Jellykit / SOL",
+      "source": "onchain_pool",
+      "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "price_usd": 0.0007330889296463704,
+      "liquidity_usd": 68853.1464,
+      "volume_24h_usd": 3899192.74913731,
+      "price_change_24h_pct": 2353.517,
+      "market_cap_usd": null,
+      "fdv_usd": 695629.647828427,
+      "unique_traders_24h": 10134,
+      "txns_24h": 72954,
+      "pool_created_at": "2026-12-02T07:46:35+00:00",
+      "score": 76.6,
+      "breakdown": {
+        "liquidity": 18.1,
+        "volume": 23.5,
+        "momentum": 5.0,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "EXTREME_MOVE",
+        "NEW_POOL_24H"
+      ],
+      "reason": "heavy 24h volume $3,899,193; liquidity $68,853; +2353.5% / 24h; pool 7.7h old; risk: EXTREME_MOVE, NEW_POOL_24H"
+    },
+    {
+      "name": "CatBoy",
+      "pair": "CatBoy / SOL",
+      "source": "onchain_pool",
+      "pool_address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "price_usd": 0.0022132119433137896,
+      "liquidity_usd": 110053.6916,
+      "volume_24h_usd": 1817870.51468872,
+      "price_change_24h_pct": 2229.544,
+      "market_cap_usd": null,
+      "fdv_usd": 2151037.70670062,
+      "unique_traders_24h": 12400,
+      "txns_24h": 201505,
+      "pool_created_at": "2026-12-02T00:18:02+00:00",
+      "score": 76.2,
+      "breakdown": {
+        "liquidity": 18.8,
+        "volume": 22.4,
+        "momentum": 5.0,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "EXTREME_MOVE",
+        "NEW_POOL_24H"
+      ],
+      "reason": "heavy 24h volume $1,817,871; deep liquidity $110,054; +2229.5% / 24h; pool 15.1h old; risk: EXTREME_MOVE, NEW_POOL_24H"
+    },
+    {
+      "name": "JOB",
+      "pair": "JOB / SOL",
+      "source": "onchain_pool",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "price_usd": 0.003912237233311412,
+      "liquidity_usd": 226284.759,
+      "volume_24h_usd": 2069863.11046043,
+      "price_change_24h_pct": 5.901,
+      "market_cap_usd": 3801737.71532185,
+      "fdv_usd": 3801730.4340801,
+      "unique_traders_24h": 978,
+      "txns_24h": 21912,
+      "pool_created_at": "2026-10-27T19:13:28+00:00",
+      "score": 73.3,
+      "breakdown": {
+        "liquidity": 20.0,
+        "volume": 22.6,
+        "momentum": 0.8,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "heavy 24h volume $2,069,863; deep liquidity $226,285; +5.9% / 24h; pool 35.8d old"
+    },
+    {
+      "name": "DELIA",
+      "pair": "DELIA / SOL",
+      "source": "onchain_pool",
+      "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "price_usd": 0.0001345575205710899,
+      "liquidity_usd": 28514.7888,
+      "volume_24h_usd": 624587.274744807,
+      "price_change_24h_pct": 32.737,
+      "market_cap_usd": 130190.289673182,
+      "fdv_usd": 130190.289673182,
+      "unique_traders_24h": 2111,
+      "txns_24h": 11237,
+      "pool_created_at": "2026-11-30T16:08:00+00:00",
+      "score": 71.7,
+      "breakdown": {
+        "liquidity": 16.6,
+        "volume": 20.7,
+        "momentum": 4.4,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $624,587; liquidity $28,515; +32.7% / 24h; pool 47.3h old"
+    },
+    {
+      "name": "INFINITE",
+      "pair": "INFINITE / SOL",
+      "source": "onchain_pool",
+      "pool_address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "price_usd": 0.00011357689869383103,
+      "liquidity_usd": 30892.364,
+      "volume_24h_usd": 1202571.78602142,
+      "price_change_24h_pct": -82.484,
+      "market_cap_usd": null,
+      "fdv_usd": 110522.691602629,
+      "unique_traders_24h": 5633,
+      "txns_24h": 25029,
+      "pool_created_at": "2026-11-30T14:04:26+00:00",
+      "score": 70.2,
+      "breakdown": {
+        "liquidity": 16.8,
+        "volume": 21.7,
+        "momentum": 1.8,
+        "size_band": 15.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "STEEP_DROP"
+      ],
+      "reason": "heavy 24h volume $1,202,572; liquidity $30,892; -82.5% / 24h; pool 2.1d old; risk: STEEP_DROP"
+    },
+    {
+      "name": "BUFFETT",
+      "pair": "BUFFETT / BRK.Bx",
+      "source": "onchain_pool",
+      "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "price_usd": 3.356714052924884e-05,
+      "liquidity_usd": 19842.285,
+      "volume_24h_usd": 5924592.50225619,
+      "price_change_24h_pct": -64.494,
+      "market_cap_usd": null,
+      "fdv_usd": 33567.14053,
+      "unique_traders_24h": 11428,
+      "txns_24h": 86302,
+      "pool_created_at": "2026-12-01T23:06:18+00:00",
+      "score": 68.8,
+      "breakdown": {
+        "liquidity": 16.0,
+        "volume": 24.2,
+        "momentum": 3.6,
+        "size_band": 10.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "STEEP_DROP",
+        "NEW_POOL_24H"
+      ],
+      "reason": "heavy 24h volume $5,924,593; liquidity $19,842; -64.5% / 24h; pool 16.3h old; risk: STEEP_DROP, NEW_POOL_24H"
+    },
+    {
+      "name": "BUFFETTCOIN",
+      "pair": "BUFFETTCOIN / SOL",
+      "source": "onchain_pool",
+      "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "price_usd": 1.4302483968878826e-05,
+      "liquidity_usd": 9690.6956,
+      "volume_24h_usd": 4575258.49421997,
+      "price_change_24h_pct": -50.84,
+      "market_cap_usd": null,
+      "fdv_usd": 14151.5281627499,
+      "unique_traders_24h": 9088,
+      "txns_24h": 79051,
+      "pool_created_at": "2026-12-01T23:02:30+00:00",
+      "score": 68.6,
+      "breakdown": {
+        "liquidity": 14.9,
+        "volume": 23.8,
+        "momentum": 4.9,
+        "size_band": 10.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "STEEP_DROP",
+        "NEW_POOL_24H"
+      ],
+      "reason": "heavy 24h volume $4,575,258; liquidity $9,691; -50.8% / 24h; pool 16.4h old; risk: STEEP_DROP, NEW_POOL_24H"
+    },
+    {
+      "name": "Baer and Ghost",
+      "symbol": "BAG",
+      "source": "market",
+      "coin_id": "baer-and-ghost",
+      "coin_url": "https://www.coingecko.com/en/coins/baer-and-ghost",
+      "price_usd": 5.416e-05,
+      "liquidity_usd": null,
+      "volume_24h_usd": 389367.0,
+      "price_change_24h_pct": null,
+      "market_cap_usd": null,
+      "fdv_usd": 53015.0,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 67.0,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 20.0,
+        "momentum": 10.0,
+        "size_band": 10.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $389,367"
+    },
+    {
+      "name": "Italian National Football Team Fan Token",
+      "symbol": "ITA",
+      "source": "market",
+      "coin_id": "italian-national-football-team-fan-token",
+      "coin_url": "https://www.coingecko.com/en/coins/italian-national-football-team-fan-token",
+      "price_usd": 0.03757704,
+      "liquidity_usd": null,
+      "volume_24h_usd": 190485.0,
+      "price_change_24h_pct": -2.10662,
+      "market_cap_usd": null,
+      "fdv_usd": 1126743.0,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 65.6,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 18.9,
+        "momentum": 9.8,
+        "size_band": 15.0,
+        "activity": 10.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $190,485; -2.1% / 24h"
+    },
+    {
+      "name": "Take-Two Interactive Software (Ondo Tokenized Stock)",
+      "symbol": "TTWOON",
+      "source": "market",
+      "coin_id": "take-two-interactive-software-ondo-tokenized-stock",
+      "coin_url": "https://www.coingecko.com/en/coins/take-two-interactive-software-ondo-tokenized-stock",
+      "price_usd": 237.88,
+      "liquidity_usd": null,
+      "volume_24h_usd": 142901.0,
+      "price_change_24h_pct": -1.66516,
+      "market_cap_usd": null,
+      "fdv_usd": 16911.74,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 65.2,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 18.4,
+        "momentum": 9.8,
+        "size_band": 10.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $142,901; -1.7% / 24h"
+    },
+    {
+      "name": "The Syndicate",
+      "symbol": "GANG",
+      "source": "market",
+      "coin_id": "the-syndicate",
+      "coin_url": "https://www.coingecko.com/en/coins/the-syndicate",
+      "price_usd": 0.00081525,
+      "liquidity_usd": null,
+      "volume_24h_usd": 28816.0,
+      "price_change_24h_pct": -12.64676,
+      "market_cap_usd": null,
+      "fdv_usd": 22086.0,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 61.7,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 15.9,
+        "momentum": 8.7,
+        "size_band": 10.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $28,816; -12.6% / 24h"
+    },
+    {
+      "name": "Twist Bioscience (Ondo Tokenized)",
+      "symbol": "TWSTON",
+      "source": "market",
+      "coin_id": "twist-bioscience-ondo-tokenized",
+      "coin_url": "https://www.coingecko.com/en/coins/twist-bioscience-ondo-tokenized",
+      "price_usd": 116.22,
+      "liquidity_usd": null,
+      "volume_24h_usd": 158961.0,
+      "price_change_24h_pct": -1.81291,
+      "market_cap_usd": 101.98,
+      "fdv_usd": 101.98,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 60.4,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 18.6,
+        "momentum": 9.8,
+        "size_band": 5.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $158,961; -1.8% / 24h"
+    },
+    {
+      "name": "MaxLinear (Ondo Tokenized)",
+      "symbol": "MXLON",
+      "source": "market",
+      "coin_id": "maxlinear-ondo-tokenized",
+      "coin_url": "https://www.coingecko.com/en/coins/maxlinear-ondo-tokenized",
+      "price_usd": 46.99,
+      "liquidity_usd": null,
+      "volume_24h_usd": 148017.0,
+      "price_change_24h_pct": -1.5653,
+      "market_cap_usd": 1130.59,
+      "fdv_usd": 1130.59,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 60.3,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 18.5,
+        "momentum": 9.8,
+        "size_band": 5.0,
+        "activity": 15.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $148,017; -1.6% / 24h"
+    },
+    {
+      "name": "Wrapped BTC (Wormhole)",
+      "symbol": "WBTC",
+      "source": "market",
+      "coin_id": "wrapped-btc-wormhole",
+      "coin_url": "https://www.coingecko.com/en/coins/wrapped-btc-wormhole",
+      "price_usd": 59435.0,
+      "liquidity_usd": null,
+      "volume_24h_usd": 6786799.0,
+      "price_change_24h_pct": -2.30485,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 58.2,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 24.4,
+        "momentum": 9.8,
+        "size_band": 7.0,
+        "activity": 5.0
+      },
+      "risk_flags": [
+        "UNKNOWN_SIZE"
+      ],
+      "reason": "heavy 24h volume $6,786,799; -2.3% / 24h; risk: UNKNOWN_SIZE"
+    },
+    {
+      "name": "PETRYK",
+      "pair": "PETRYK / SOL",
+      "source": "onchain_pool",
+      "pool_address": "J3rGavQW3pkLrYeCqMy2v5QdDgjwwD4nUsULu1uk2tyv",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/J3rGavQW3pkLrYeCqMy2v5QdDgjwwD4nUsULu1uk2tyv",
+      "price_usd": 5.073154664379827e-06,
+      "liquidity_usd": 3540.7994,
+      "volume_24h_usd": 16214.1044770628,
+      "price_change_24h_pct": 58.855,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "unique_traders_24h": 176,
+      "txns_24h": 420,
+      "pool_created_at": "2026-12-02T15:24:55+00:00",
+      "score": 58.1,
+      "breakdown": {
+        "liquidity": 13.2,
+        "volume": 15.0,
+        "momentum": 7.8,
+        "size_band": 7.0,
+        "activity": 15.0
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY",
+        "UNKNOWN_SIZE",
+        "BRAND_NEW_POOL"
+      ],
+      "reason": "solid 24h volume $16,214; liquidity $3,541; +58.9% / 24h; pool 0.0h old; risk: LOW_LIQUIDITY, UNKNOWN_SIZE, BRAND_NEW_POOL"
+    },
+    {
+      "name": "LinkedNation",
+      "symbol": "$NATION",
+      "source": "market",
+      "coin_id": "linkednation",
+      "coin_url": "https://www.coingecko.com/en/coins/linkednation",
+      "price_usd": 0.00026093,
+      "liquidity_usd": null,
+      "volume_24h_usd": 13725.04,
+      "price_change_24h_pct": -2.33082,
+      "market_cap_usd": null,
+      "fdv_usd": 260927.0,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 56.5,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 14.8,
+        "momentum": 9.8,
+        "size_band": 15.0,
+        "activity": 5.0
+      },
+      "risk_flags": [],
+      "reason": "solid 24h volume $13,725; -2.3% / 24h"
+    },
+    {
+      "name": "Dyl",
+      "symbol": "DYL",
+      "source": "market",
+      "coin_id": "dyl",
+      "coin_url": "https://www.coingecko.com/en/coins/dyl",
+      "price_usd": 0.00010996,
+      "liquidity_usd": null,
+      "volume_24h_usd": 7217.29,
+      "price_change_24h_pct": -0.01599,
+      "market_cap_usd": null,
+      "fdv_usd": 109959.0,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 55.8,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 13.8,
+        "momentum": 10.0,
+        "size_band": 15.0,
+        "activity": 5.0
+      },
+      "risk_flags": [],
+      "reason": "thin 24h volume $7,217; -0.0% / 24h"
+    },
+    {
+      "name": "Bridged USD Coin (Wormhole Ethereum)",
+      "symbol": "USDCET",
+      "source": "market",
+      "coin_id": "usd-coin-wormhole-from-ethereum",
+      "coin_url": "https://www.coingecko.com/en/coins/usd-coin-wormhole-from-ethereum",
+      "price_usd": 0.999549,
+      "liquidity_usd": null,
+      "volume_24h_usd": 1108147.0,
+      "price_change_24h_pct": -0.00901,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "unique_traders_24h": null,
+      "txns_24h": null,
+      "pool_created_at": null,
+      "score": 55.6,
+      "breakdown": {
+        "liquidity": 12.0,
+        "volume": 21.6,
+        "momentum": 10.0,
+        "size_band": 7.0,
+        "activity": 5.0
+      },
+      "risk_flags": [
+        "UNKNOWN_SIZE"
+      ],
+      "reason": "heavy 24h volume $1,108,147; -0.0% / 24h; risk: UNKNOWN_SIZE"
+    }
+  ]
+}

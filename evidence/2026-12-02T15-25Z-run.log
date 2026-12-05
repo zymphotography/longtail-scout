@@ -1,0 +1,23 @@
+No API key — using keyless CoinGecko demo endpoints.
+[2026-12-02T15:25:48.827819+00:00] LongTail Scout — fetching live CoinGecko data...
+  -> /coins/markets (solana-ecosystem, market_cap asc)
+     500 market rows
+  -> /onchain/networks/solana/new_pools
+     40 new pools
+  -> /onchain/networks/solana/trending_pools
+     20 trending pools
+  -> /search/trending
+     15 trending coins
+  544 raw candidates (44 pools + 500 market rows)
+  74 candidates after filters (max mcap $10,000,000, min vol $100, min pool liquidity $1,000)
+
+Top 20 watchlist written:
+  Markdown: evidence/2026-12-02T15-25Z/watchlist.md
+  JSON:     evidence/2026-12-02T15-25Z/watchlist.json
+  HTML:     evidence/2026-12-02T15-25Z/report.html
+  1. mihao — score 81.1 — solid 24h volume $909,956; deep liquidity $288,652; -5.3% / 24h; pool 37.9d old
+  2. Warren — score 77.8 — heavy 24h volume $7,237,741; liquidity $79,438; +1830.9% / 24h; pool 16.1h old; risk: EXTREME_MOVE, NEW_POOL_24H
+  3. Jellykit — score 76.6 — heavy 24h volume $3,899,193; liquidity $68,853; +2353.5% / 24h; pool 7.7h old; risk: EXTREME_MOVE, NEW_POOL_24H
+  4. CatBoy — score 76.2 — heavy 24h volume $1,817,871; deep liquidity $110,054; +2229.5% / 24h; pool 15.1h old; risk: EXTREME_MOVE, NEW_POOL_24H
+  5. JOB — score 73.3 — heavy 24h volume $2,069,863; deep liquidity $226,285; +5.9% / 24h; pool 35.8d old
+  Alerts (24): VOLUME_SPIKE:mihao; NEW_POOL_LIQUID:Warren; VOLUME_SPIKE:Warren; SHARP_MOVE:Warren; NEW_POOL_LIQUID:Jellykit; VOLUME_SPIKE:Jellykit; SHARP_MOVE:Jellykit; NEW_POOL_LIQUID:CatBoy

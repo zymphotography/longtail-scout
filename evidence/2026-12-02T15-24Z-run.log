@@ -1,0 +1,25 @@
+  ! HTTP 401 on /onchain/networks/solana/new_pools (keyless onchain endpoint), retrying once after 15s...
+  ! HTTP 401 on /onchain/networks/solana/trending_pools (keyless onchain endpoint), retrying once after 15s...
+No API key — using keyless CoinGecko demo endpoints.
+[2026-12-02T15:24:17.217210+00:00] LongTail Scout — fetching live CoinGecko data...
+  -> /coins/markets (solana-ecosystem, market_cap asc)
+     500 market rows
+  -> /onchain/networks/solana/new_pools
+     40 new pools
+  -> /onchain/networks/solana/trending_pools
+     20 trending pools
+  -> /search/trending
+     15 trending coins
+  560 raw candidates (60 pools + 500 market rows)
+  104 candidates after filters (max mcap $10,000,000, min vol $100, min pool liquidity $1,000)
+
+Top 20 watchlist written:
+  Markdown: evidence/2026-12-02T15-24Z/watchlist.md
+  JSON:     evidence/2026-12-02T15-24Z/watchlist.json
+  HTML:     evidence/2026-12-02T15-24Z/report.html
+  1. CLAUDIA — score 85.2 — heavy 24h volume $11,412,679; deep liquidity $574,149; +102.8% / 24h; pool 56.6d old
+  2. mihao — score 81.2 — solid 24h volume $909,735; deep liquidity $290,208; -4.9% / 24h; pool 37.9d old
+  3. BRK.Bx — score 78.6 — heavy 24h volume $11,654,374; liquidity $55,860; -41.0% / 24h; pool 86.8d old
+  4. TRUMP — score 78.1 — heavy 24h volume $8,087,206; deep liquidity $3,564,987; -10.3% / 24h; pool 683.4d old
+  5. Warren — score 77.8 — heavy 24h volume $7,237,133; liquidity $79,053; +1832.8% / 24h; pool 16.1h old; risk: EXTREME_MOVE, NEW_POOL_24H
+  Alerts (51): VOLUME_SPIKE:CLAUDIA; SHARP_MOVE:CLAUDIA; VOLUME_SPIKE:mihao; VOLUME_SPIKE:BRK.Bx; NEW_POOL_LIQUID:Warren; VOLUME_SPIKE:Warren; SHARP_MOVE:Warren; NEW_POOL_LIQUID:Jellykit

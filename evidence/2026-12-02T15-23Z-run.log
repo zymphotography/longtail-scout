@@ -1,0 +1,8 @@
+
+ERROR: CoinGecko /onchain/networks/solana/new_pools returned HTTP 401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.
+No output was written: the API was unreachable or refused the request, and LongTail Scout never invents data.
+No API key — using keyless CoinGecko demo endpoints.
+[2026-12-02T15:23:04.166498+00:00] LongTail Scout — fetching live CoinGecko data...
+  -> /coins/markets (solana-ecosystem, market_cap asc)
+     500 market rows
+  -> /onchain/networks/solana/new_pools
